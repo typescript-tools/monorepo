@@ -1,3 +1,11 @@
+## [10.1.92](https://github.com/typescript-tools/monorepo/compare/v10.1.91...v10.1.92) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate serde_json to v1.0.157 ([#134](https://github.com/typescript-tools/monorepo/issues/134)) ([d03d69a](https://github.com/typescript-tools/monorepo/commit/d03d69a8a86444217aa8b45ea1adcb93fae60f57))
+* **deps:** update rust crate serde_json to v1.0.158 ([#135](https://github.com/typescript-tools/monorepo/issues/135)) ([184fead](https://github.com/typescript-tools/monorepo/commit/184fead58306e1b32c487d37b7acf3e751b6d2e4))
+
 ## [10.1.91](https://github.com/typescript-tools/monorepo/compare/v10.1.90...v10.1.91) (2026-11-25)
 
 
